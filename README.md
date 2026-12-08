@@ -105,14 +105,13 @@ Program dimulai dengan menampilkan menu utama. Pengguna kemudian memilih salah s
 Setelah proses pada fitur yang dipilih selesai, program akan kembali ke menu utama. Proses tersebut akan terus berulang sampai pengguna memilih menu keluar.
 
 5.4 Flowchart Program
-
 Flowchart berikut menggambarkan alur kerja utama program Password Tool.
-
 ```mermaid
 flowchart TD
     A([MULAI]) --> B[Membersihkan Layar dan Menampilkan Menu]
     B --> C[/Memasukkan Pilihan Menu/]
     C --> D{Pilihan Menu}
+
     D -->|1| E[/Memasukkan Panjang Password/]
     E --> F{Input Angka Valid?}
     F -->|Tidak| G[/Menampilkan Pesan Kesalahan/]
@@ -150,9 +149,8 @@ flowchart TD
     Z --> AA
 
     AA --> B
-    Y --> AB([SELESAI])```
-
-
+    Y --> AB([SELESAI])
+```
 6. Daftar Kontributor
 
 No.| Nama Lengkap| NIM| Akun GitHub| Peran
