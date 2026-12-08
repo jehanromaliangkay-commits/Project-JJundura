@@ -2,13 +2,13 @@
 
 **JUDUL PROGRAM : PASSWORD TOOL**
 
-1. Pendahuluan
+**1. Pendahuluan**
 
 Password Tool merupakan program berbasis Python yang digunakan untuk membantu pengguna memeriksa, membuat, dan memperkuat kata sandi (password). Program ini dijalankan melalui Command Line Interface (CLI) dengan menyediakan menu sederhana sehingga mudah digunakan.
 
 Program ini bertujuan untuk membantu pengguna memahami tingkat kekuatan password serta menghasilkan password dengan kombinasi karakter yang lebih beragam.
 
-2. Fitur Utama
+**2. Fitur Utama**
 
 Program Password Tool memiliki tiga fitur utama:
 
@@ -33,7 +33,7 @@ Fitur ini digunakan untuk memodifikasi password agar memiliki kombinasi karakter
 
 Fitur ini digunakan untuk memodifikasi password agar memiliki kombinasi karakter yang lebih beragam. Program dapat mengubah beberapa huruf menjadi angka atau simbol yang menyerupai huruf tersebut serta menambahkan karakter yang diperlukan.
 
-3. Panduan Instalasi
+**3. Panduan Instalasi**
 
 Untuk menjalankan program Password Tool, pengguna perlu mempersiapkan beberapa hal berikut:
 
@@ -44,7 +44,7 @@ Untuk menjalankan program Password Tool, pengguna perlu mempersiapkan beberapa h
 
 Program ini menggunakan modul bawaan Python sehingga tidak memerlukan instalasi library tambahan.
 
-4. Panduan Menjalankan Program
+**4. Panduan Menjalankan Program**
 
 Program dapat dijalankan melalui Terminal atau Command Prompt.
 
