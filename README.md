@@ -108,45 +108,50 @@ Setelah proses pada fitur yang dipilih selesai, program akan kembali ke menu uta
 
 Flowchart berikut menggambarkan alur kerja utama program Password Tool.
 
+```mermaid
 flowchart TD
     A([MULAI]) --> B[Membersihkan Layar dan Menampilkan Menu]
     B --> C[/Memasukkan Pilihan Menu/]
     C --> D{Pilihan Menu}
-
     D -->|1| E[/Memasukkan Panjang Password/]
     E --> F{Input Angka Valid?}
     F -->|Tidak| G[/Menampilkan Pesan Kesalahan/]
-    F -->|Ya| H[Memproses Pembuatan Password]
-    H --> I[/Menampilkan Password dan Kekuatan/]
+    F -->|Ya| H{Panjang Kurang dari 12?}
+    H -->|Ya| I[/Menampilkan Peringatan Minimal 12 Karakter/]
+    H -->|Tidak| J[Memproses Pembuatan Password]
+    I --> J
+    J --> K[/Menampilkan Password dan Kekuatan/]
 
-    D -->|2| J[/Memasukkan Password/]
-    J --> K{Password Kosong?}
-    K -->|Ya| L[/Menampilkan Pesan Kesalahan/]
-    K -->|Tidak| M[Menghitung Kekuatan Password]
-    M --> N[/Menampilkan Hasil Pemeriksaan/]
+    D -->|2| L[/Memasukkan Password/]
+    L --> M{Password Kosong?}
+    M -->|Ya| N[/Menampilkan Pesan Kesalahan/]
+    M -->|Tidak| O[Menghitung Kekuatan Password]
+    O --> P[/Menampilkan Hasil Pemeriksaan/]
 
-    D -->|3| O[/Memasukkan Password/]
-    O --> P{Password Kosong?}
-    P -->|Ya| Q[/Menampilkan Pesan Kesalahan/]
-    P -->|Tidak| R[Memeriksa Kekuatan Password]
-    R --> S{Password Sudah Kuat?}
-    S -->|Ya| T[/Menampilkan Pesan Tidak Perlu Diperkuat/]
-    S -->|Tidak| U[Memproses Penguatan Password]
-    U --> V[/Menampilkan Password Asli dan Hasil Penguatan/]
+    D -->|3| Q[/Memasukkan Password/]
+    Q --> R{Password Kosong?}
+    R -->|Ya| S[/Menampilkan Pesan Kesalahan/]
+    R -->|Tidak| T[Memeriksa Kekuatan Password]
+    T --> U{Password Sudah Kuat?}
+    U -->|Ya| V[/Menampilkan Pesan Tidak Perlu Diperkuat/]
+    U -->|Tidak| W[Memproses Penguatan Password]
+    W --> X[/Menampilkan Password Asli dan Hasil Penguatan/]
 
-    D -->|4| W[/Menampilkan Pesan Perpisahan/]
-    D -->|Pilihan Lain| X[/Menampilkan Pesan Menu Tidak Valid/]
+    D -->|4| Y[/Menampilkan Pesan Perpisahan/]
+    D -->|Pilihan Lain| Z[/Menampilkan Pesan Menu Tidak Valid/]
 
-    G --> Y[/Menekan Enter/]
-    I --> Y
-    L --> Y
-    N --> Y
-    Q --> Y
-    T --> Y
-    V --> Y
-    X --> Y
-    Y --> B
-    W --> Z([SELESAI])
+    G --> AA[/Menekan Enter/]
+    K --> AA
+    N --> AA
+    P --> AA
+    S --> AA
+    V --> AA
+    X --> AA
+    Z --> AA
+
+    AA --> B
+    Y --> AB([SELESAI])```
+
 
 6. Daftar Kontributor
 
