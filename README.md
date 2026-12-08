@@ -70,3 +70,89 @@ Setelah program dijalankan, pengguna akan melihat menu utama yang menyediakan em
 4.3 Mengakhiri Program
 
 Untuk mengakhiri program, pengguna dapat memilih menu nomor 4 (Keluar). Program kemudian akan menampilkan pesan perpisahan dan berhenti berjalan.
+
+
+5. Dokumentasi Teknis
+
+5.1 Bahasa Pemrograman dan Library
+
+Program Password Tool dibuat menggunakan bahasa pemrograman Python. Program ini menggunakan beberapa modul bawaan Python, yaitu:
+
+- "os": Digunakan untuk membersihkan tampilan terminal.
+- "random": Digunakan untuk memilih dan mengacak karakter password.
+- "string": Digunakan untuk menyediakan kumpulan karakter seperti huruf dan angka.
+
+5.2 Proses Pemeriksaan Kekuatan Password
+
+Pemeriksaan kekuatan password dilakukan berdasarkan lima kriteria:
+
+1. Password memiliki minimal 8 karakter.
+2. Password memiliki minimal 12 karakter.
+3. Password mengandung huruf besar dan huruf kecil.
+4. Password mengandung angka.
+5. Password mengandung simbol khusus.
+
+Hasil penilaian ditentukan berdasarkan jumlah kriteria yang terpenuhi:
+
+- Lemah: Memenuhi maksimal 2 kriteria.
+- Sedang: Memenuhi 3 sampai 4 kriteria.
+- Kuat: Memenuhi seluruh 5 kriteria.
+
+5.3 Alur Kerja Program
+
+Program dimulai dengan menampilkan menu utama. Pengguna kemudian memilih salah satu fitur yang tersedia, yaitu membuat password, memeriksa kekuatan password, memperkuat password, atau keluar dari program.
+
+Setelah proses pada fitur yang dipilih selesai, program akan kembali ke menu utama. Proses tersebut akan terus berulang sampai pengguna memilih menu keluar.
+
+5.4 Flowchart Program
+
+Flowchart berikut menggambarkan alur kerja utama program Password Tool.
+
+flowchart TD
+    A([MULAI]) --> B[Membersihkan Layar dan Menampilkan Menu]
+    B --> C[/Memasukkan Pilihan Menu/]
+    C --> D{Pilihan Menu}
+
+    D -->|1| E[/Memasukkan Panjang Password/]
+    E --> F{Input Angka Valid?}
+    F -->|Tidak| G[/Menampilkan Pesan Kesalahan/]
+    F -->|Ya| H[Memproses Pembuatan Password]
+    H --> I[/Menampilkan Password dan Kekuatan/]
+
+    D -->|2| J[/Memasukkan Password/]
+    J --> K{Password Kosong?}
+    K -->|Ya| L[/Menampilkan Pesan Kesalahan/]
+    K -->|Tidak| M[Menghitung Kekuatan Password]
+    M --> N[/Menampilkan Hasil Pemeriksaan/]
+
+    D -->|3| O[/Memasukkan Password/]
+    O --> P{Password Kosong?}
+    P -->|Ya| Q[/Menampilkan Pesan Kesalahan/]
+    P -->|Tidak| R[Memeriksa Kekuatan Password]
+    R --> S{Password Sudah Kuat?}
+    S -->|Ya| T[/Menampilkan Pesan Tidak Perlu Diperkuat/]
+    S -->|Tidak| U[Memproses Penguatan Password]
+    U --> V[/Menampilkan Password Asli dan Hasil Penguatan/]
+
+    D -->|4| W[/Menampilkan Pesan Perpisahan/]
+    D -->|Pilihan Lain| X[/Menampilkan Pesan Menu Tidak Valid/]
+
+    G --> Y[/Menekan Enter/]
+    I --> Y
+    L --> Y
+    N --> Y
+    Q --> Y
+    T --> Y
+    V --> Y
+    X --> Y
+    Y --> B
+    W --> Z([SELESAI])
+
+6. Daftar Kontributor
+
+No.| Nama Lengkap| NIM| Akun GitHub| Peran
+1| Nama Anggota 1| NIM 1| @username1| Project Maintainer
+2| Nama Anggota 2| NIM 2| @username2| Dokumentasi Penggunaan
+3| Nama Anggota 3| NIM 3| @username3| Dokumentasi Teknis
+
+Catatan: Ganti nama, NIM, dan username GitHub sesuai identitas masing-masing anggota.
